@@ -37,6 +37,27 @@ header {
     background: url(https://postodeescuta.github.io/farol-dos-blogs/images/lighthouse.png) no-repeat top center;
 }
 
+.main-menu {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.main-menu a {
+    background: rgba(255,255,255,0.15);
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.main-menu a:hover {
+    background: rgba(255,255,255,0.3);
+}
+
 header h1 {
     font-size: 42px;
     margin-bottom: 10px;
