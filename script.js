@@ -47,4 +47,60 @@ function renderizar(lista) {
 
         if (primeiraLetra !== letraAtual) {
 
-            letraAtual = 
+            letraAtual = primeiraLetra;
+
+            const letra = document.createElement("div");
+
+            letra.className = "letter";
+            letra.id = letraAtual;
+            letra.textContent = letraAtual;
+
+            directory.appendChild(letra);
+
+        }
+
+        const row = document.createElement("div");
+
+        row.className = "blog";
+
+        let html = `
+            <a href="${blog.url}" target="_blank">
+                ${blog.titulo}
+            </a>
+
+            <span class="url">${blog.url}</span>
+        `;
+
+        if (blog.urlsapo) {
+
+            html += `
+                <span class="urlsapo">
+                    Arquivo: ${blog.urlsapo}
+                </span>
+            `;
+
+        }
+
+        row.innerHTML = html;
+
+        directory.appendChild(row);
+
+    });
+
+}
+
+search.addEventListener("input", () => {
+
+    const termo = search.value.toLowerCase();
+
+    const filtrados = blogs.filter(blog =>
+
+        (blog.titulo || "").toLowerCase().includes(termo) ||
+        (blog.url || "").toLowerCase().includes(termo) ||
+        (blog.urlsapo || "").toLowerCase().includes(termo)
+
+    );
+
+    renderizar(filtrados);
+
+});
