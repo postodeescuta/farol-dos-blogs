@@ -43,6 +43,19 @@ header {
     font-size: 0.95rem;
 }
 
+nav a,
+nav a:visited {
+    color: white;
+    text-decoration: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+nav a:hover {
+    background: rgba(255,255,255,0.1);
+}
+
 .lighthouse {
     font-size: 60px;
     margin: auto;
