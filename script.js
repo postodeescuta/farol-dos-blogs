@@ -81,6 +81,18 @@ function renderizar(lista) {
 
         }
 
+        if (blog.arquivo) {
+
+            html += `
+                <span class="arquivo">
+                    <a href="${blog.arquivo}" target="_blank">
+                        Ver no Arquivo.pt
+                    </a>
+                </span>
+            `;
+
+        }
+
         row.innerHTML = html;
 
         directory.appendChild(row);
