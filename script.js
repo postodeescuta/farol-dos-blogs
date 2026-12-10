@@ -75,7 +75,12 @@ function renderizar(lista) {
 
             html += `
                 <span class="urlsapo">
-                    Arquivo: ${blog.urlsapo}
+                    Arquivo:
+                    ${
+                        blog.arquivo
+                            ? `<a href="${blog.arquivo}" target="_blank">${blog.urlsapo}</a>`
+                            : blog.urlsapo
+                    }
                 </span>
             `;
 
@@ -96,11 +101,4 @@ search.addEventListener("input", () => {
     const filtrados = blogs.filter(blog =>
 
         (blog.titulo || "").toLowerCase().includes(termo) ||
-        (blog.url || "").toLowerCase().includes(termo) ||
-        (blog.urlsapo || "").toLowerCase().includes(termo)
-
-    );
-
-    renderizar(filtrados);
-
-});
+        (blog.url || "")
