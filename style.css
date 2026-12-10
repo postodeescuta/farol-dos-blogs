@@ -170,6 +170,17 @@ main {
     opacity: 0.85;
 }
 
+.arquivo-link {
+    font-size: 0.75rem;
+    color: #999;
+    text-decoration: none;
+    letter-spacing: 0.03em;
+}
+
+.arquivo-link:hover {
+    color: #666;
+}
+
 footer {
     text-align: center;
     padding: 30px;
