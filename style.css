@@ -35,7 +35,7 @@ header {
     top: 1rem;
     right: 1rem;
     display: flex;
-    gap: 1rem;
+    gap: 0.3rem;
 }
 
 .top-menu a {
