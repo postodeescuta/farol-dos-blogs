@@ -102,6 +102,12 @@
 	"arquivo": ""	
   },
   {
+    "titulo": "Da vida de Pi",
+    "url": "https://pinilla77.substack.com/",
+    "urlsapo": "https://davidadepi.blogs.sapo.pt",
+	"arquivo": ""	
+  },
+  {
     "titulo": "Delito de Opinião",
     "url": "https://delitodeopiniao.pt",
     "urlsapo": "https://delitodeopiniao.blogs.sapo.pt",
@@ -131,6 +137,12 @@
     "urlsapo": "https://emletraspequeninas.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Femletraspequeninas.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Femletraspequeninas.blogs.sapo.pt"	
   },
+  {
+    "titulo": "Entre Curvas",
+    "url": "https://entrecurvas.pt",
+    "urlsapo": "",
+	"arquivo": ""	
+  },  
   {
     "titulo": "Entre Parêntesis",
     "url": "https://entre-parentesis.pt",
