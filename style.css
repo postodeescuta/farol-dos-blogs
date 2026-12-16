@@ -275,6 +275,18 @@ a.archive-button:visited {
     content: " ↗";
 }
 
+.highlight-excerpt {
+    margin: 0.8rem 0;
+    line-height: 1.5;
+    color: #444;
+}
+
+.read-more {
+    font-weight: 600;
+    text-decoration: none;
+}
+
+
 footer {
     text-align: center;
     padding: 30px;
