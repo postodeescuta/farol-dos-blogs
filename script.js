@@ -131,7 +131,12 @@ fetch(
 
   const container = document.getElementById("highlights-feed");
 
-  container.innerHTML = data.items.map(post => {
+  if (!data.items || data.items.length === 0) {
+    container.innerHTML = "<p>Sem sugestões disponíveis.</p>";
+    return;
+  }
+
+  const cards = data.items.map(post => {
 
     const parser = new DOMParser();
     const doc = parser.parseFromString(post.description, "text/html");
@@ -154,7 +159,24 @@ fetch(
 
   }).join("");
 
+  container.innerHTML = `
+    ${cards}
+
+    <div class="more-suggestions">
+      <a
+        href="https://postodeescuta.blogspot.com/search/label/blogs"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Mais sugestões →
+      </a>
+    </div>
+  `;
+
 })
 .catch(error => {
   console.error(error);
+
+  document.getElementById("highlights-feed").innerHTML =
+    "<p>Não foi possível carregar as sugestões.</p>";
 });
