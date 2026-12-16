@@ -247,8 +247,9 @@ a.archive-button:visited {
     border-radius: 4px;
 }
 
-.arquivo-link,
-.arquivo-link:visited {
+a.arquivo-link,
+a.arquivo-link:link,
+a.arquivo-link:visited {
     display: inline-block;
     float: right;
 
@@ -256,7 +257,7 @@ a.archive-button:visited {
     margin-top: 4px;
 
     background: #1c75c0;
-    color: #fff;
+    color: #ffffff !important;
 
     text-decoration: none;
     text-transform: uppercase;
@@ -266,12 +267,13 @@ a.archive-button:visited {
     border-radius: 4px;
 }
 
-.arquivo-link:hover {
+a.arquivo-link:hover,
+a.arquivo-link:focus {
     background: #155c96;
-    color: #fff;
+    color: #ffffff !important;
 }
 
-.arquivo-link::after {
+a.arquivo-link::after {
     content: " ↗";
 }
 
