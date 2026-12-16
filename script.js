@@ -131,49 +131,30 @@ fetch(
 
   const container = document.getElementById("highlights-feed");
 
-  if (!data.items || data.items.length === 0) {
-    container.innerHTML = "<p>Sem sugestões disponíveis.</p>";
-    return;
-  }
-
   container.innerHTML = data.items.map(post => {
 
-    const texto = post.description
-      .replace(/<[^>]+>/g, " ")
-      .replace(/\s+/g, " ")
-      .trim()
-      .substring(0, 250);
+    const parser = new DOMParser();
+    const doc = parser.parseFromString(post.description, "text/html");
+
+    const primeiroLink = doc.querySelector("a");
+
+    if (!primeiroLink) {
+      return "";
+    }
 
     return `
       <article class="highlight-card">
-
         <h3>
-          <a href="${post.link}" target="_blank" rel="noopener">
-            ${post.title}
+          <a href="${primeiroLink.href}" target="_blank" rel="noopener">
+            ${primeiroLink.textContent}
           </a>
         </h3>
-
-        <p class="highlight-excerpt">
-          ${texto}...
-        </p>
-
-        <a
-          class="read-more"
-          href="${post.link}"
-          target="_blank"
-          rel="noopener"
-        >
-          Ler mais →
-        </a>
-
       </article>
     `;
+
   }).join("");
 
 })
 .catch(error => {
   console.error(error);
-
-  document.getElementById("highlights-feed").innerHTML =
-    "<p>Não foi possível carregar os destaques.</p>";
 });
