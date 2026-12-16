@@ -117,7 +117,7 @@ search.addEventListener("input", () => {
 
 });
 
-// Destaques automáticos do Blogger
+// Sugestões de leitura automáticas
 
 const feedUrl =
   "https://postodeescuta.blogspot.com/feeds/posts/default/-/blogs?alt=rss&max-results=3";
@@ -132,22 +132,43 @@ fetch(
   const container = document.getElementById("highlights-feed");
 
   if (!data.items || data.items.length === 0) {
-    container.innerHTML = "<p>Sem destaques disponíveis.</p>";
+    container.innerHTML = "<p>Sem sugestões disponíveis.</p>";
     return;
   }
 
-  container.innerHTML = data.items.map(post => `
-    <article class="highlight-card">
-      <h3>
-        <a href="${post.link}" target="_blank" rel="noopener">
-          ${post.title}
+  container.innerHTML = data.items.map(post => {
+
+    const texto = post.description
+      .replace(/<[^>]+>/g, " ")
+      .replace(/\s+/g, " ")
+      .trim()
+      .substring(0, 250);
+
+    return `
+      <article class="highlight-card">
+
+        <h3>
+          <a href="${post.link}" target="_blank" rel="noopener">
+            ${post.title}
+          </a>
+        </h3>
+
+        <p class="highlight-excerpt">
+          ${texto}...
+        </p>
+
+        <a
+          class="read-more"
+          href="${post.link}"
+          target="_blank"
+          rel="noopener"
+        >
+          Ler mais →
         </a>
-      </h3>
-      <span class="highlight-url">
-        Posto de Escuta
-      </span>
-    </article>
-  `).join("");
+
+      </article>
+    `;
+  }).join("");
 
 })
 .catch(error => {
