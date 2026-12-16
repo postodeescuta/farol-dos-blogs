@@ -228,6 +228,12 @@
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Flivrosecoisasdavida.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Flivrosecoisasdavida.blogs.sapo.pt"	
   },
   {
+    "titulo": "Ma-schamba",
+    "url": "",
+    "urlsapo": "https://ma-schamba.blogs.sapo.pt",
+	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fma-schamba.blogs.sapo.pt&from=19910806&to=20261216&adv_and=https%3A%2F%2Fma-schamba.blogs.sapo.pt"	
+  },
+  {
     "titulo": "Mar de Maio",
     "url": "https://inesmm.substack.com/",
     "urlsapo": "https://mardemaio.blogs.sapo.pt",
@@ -292,6 +298,12 @@
     "url": "https://parasoltarideias.blogs.sapo.pt",
     "urlsapo": "https://parasoltarideias.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fparasoltarideias.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fparasoltarideias.blogs.sapo.pt"	
+  },
+  {
+    "titulo": "Posto de Escuta",
+    "url": "https://postodeescuta.blogspot.com",
+    "urlsapo": "https://postodeescuta.blogs.sapo.pt",
+	"arquivo": ""	
   },
   {
     "titulo": "Presidiário",
