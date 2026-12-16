@@ -116,3 +116,43 @@ search.addEventListener("input", () => {
     renderizar(filtrados);
 
 });
+
+// Destaques automáticos do Blogger
+
+const feedUrl =
+  "https://postodeescuta.blogspot.com/feeds/posts/default/-/blogs?alt=rss&max-results=3";
+
+fetch(
+  "https://api.rss2json.com/v1/api.json?rss_url=" +
+  encodeURIComponent(feedUrl)
+)
+.then(response => response.json())
+.then(data => {
+
+  const container = document.getElementById("highlights-feed");
+
+  if (!data.items || data.items.length === 0) {
+    container.innerHTML = "<p>Sem destaques disponíveis.</p>";
+    return;
+  }
+
+  container.innerHTML = data.items.map(post => `
+    <article class="highlight-card">
+      <h3>
+        <a href="${post.link}" target="_blank" rel="noopener">
+          ${post.title}
+        </a>
+      </h3>
+      <span class="highlight-url">
+        Posto de Escuta
+      </span>
+    </article>
+  `).join("");
+
+})
+.catch(error => {
+  console.error(error);
+
+  document.getElementById("highlights-feed").innerHTML =
+    "<p>Não foi possível carregar os destaques.</p>";
+});
