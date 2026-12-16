@@ -286,6 +286,16 @@ a.archive-button:visited {
     text-decoration: none;
 }
 
+.more-suggestions {
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.more-suggestions a {
+    font-weight: 600;
+    text-decoration: none;
+}
+
 
 footer {
     text-align: center;
