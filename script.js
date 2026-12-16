@@ -85,7 +85,7 @@ function renderizar(lista) {
 
             html += `
                 <span class="arquivo">
-                    <a href="${blog.arquivo}" target="_blank" rel="noopener noreferrer" class="arquivo-link">
+                    <a href="${blog.arquivo}" class="arquivo-link" target="_blank" rel="noopener noreferrer" >
                         Ver no Arquivo.pt
                     </a>
                 </span>
