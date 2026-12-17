@@ -19,7 +19,7 @@
   },
   {
     "titulo": "A Poesia do Drible",
-    "url": "https://apoesiadodrible.blogs.sapo.pt",
+    "url": "",
     "urlsapo": "https://apoesiadodrible.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fapoesiadodrible.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fapoesiadodrible.blogs.sapo.pt"
   },
@@ -87,12 +87,6 @@
     "titulo": "Blog do Caixote",
     "url": "https://oblogdocaixote.blogspot.com",
     "urlsapo": "https://blogdocaixote.blogs.sapo.pt/",
-	"arquivo": ""
-  },
-  {
-    "titulo": "Bicho do Mato",
-    "url": "https://bichodomato365.wordpress.com",
-    "urlsapo": "https://bicho-do-mato.blogs.sapo.pt/",
 	"arquivo": ""
   },
   {
@@ -358,6 +352,12 @@
     "url": "https://ritadanova.substack.com",
     "urlsapo": "https://ritadanova.blogs.sapo.pt",
 	"arquivo": ""	
+  },
+  {
+    "titulo": "SardinhaSemlata",
+    "url": "",
+    "urlsapo": "https://sardinhasemlata.blogs.sapo.pt",
+	"arquivo": "https://arquivo.pt/url/search?q=https%3A%2F%2Fsardinhasemlata.blogs.sapo.pt&l=pt&from=19910806&to=20261217&trackingId=0ff1ac60eb25442b441a_93ea47541299035ef550&adv_and=https%3A%2F%2Fsardinhasemlata.blogs.sapo.pt"	
   },
   {
     "titulo": "Sorriso Incógnito",
