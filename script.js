@@ -136,7 +136,7 @@ fetch(
     return;
   }
 
-  const cards = data.items.map(post => {
+const cards = data.items.slice(0, 3).map(post => {
 
     const parser = new DOMParser();
     const doc = parser.parseFromString(post.description, "text/html");
