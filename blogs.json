@@ -60,6 +60,12 @@
 	"arquivo": ""
   },
   {
+    "titulo": "Aquém Tejo",
+    "url": "https://aquem-tejo.blogs.sapo.pt",
+    "urlsapo": "https://aquem-tejo.blogs.sapo.pt",
+	"arquivo": "https://arquivo.pt/url/search?q=https%3A%2F%2Faquem-tejo.blogs.sapo.pt%2F&l=pt&from=19910806&to=20261217&trackingId=0ff1ac60eb25442b441a_f9497ca4f280f8835579&adv_and=https%3A%2F%2Faquem-tejo.blogs.sapo.pt%2F"
+  },
+  {
     "titulo": "Arca de Darwin",
     "url": "https://arcadedarwin2.blogspot.com",
     "urlsapo": "https://arcadedarwin.blogs.sapo.pt",
@@ -355,7 +361,7 @@
   },
   {
     "titulo": "SardinhaSemlata",
-    "url": "",
+    "url": "https://sardinhasemlata.blogs.sapo.pt",
     "urlsapo": "https://sardinhasemlata.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?q=https%3A%2F%2Fsardinhasemlata.blogs.sapo.pt&l=pt&from=19910806&to=20261217&trackingId=0ff1ac60eb25442b441a_93ea47541299035ef550&adv_and=https%3A%2F%2Fsardinhasemlata.blogs.sapo.pt"	
   },
