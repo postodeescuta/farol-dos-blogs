@@ -42,9 +42,21 @@
 	"arquivo": ""
   },
   {
+    "titulo": "Alice Alfazema",
+    "url": "https://alicealfazema.substack.com",
+    "urlsapo": "https://alicealfazema.blogs.sapo.pt",
+	"arquivo": ""
+  },
+  {
     "titulo": "Amélia Gouge",
-    "url": "https://ameliagouge.blogspot.com/",
+    "url": "",
     "urlsapo": "https://ameliagouge.blogs.sapo.pt",
+	"arquivo": "https://arquivo.pt/url/search?q=https%3A%2F%2Fameliagouge.blogs.sapo.pt&l=pt&from=19910806&to=20261217&trackingId=0ff1ac60eb25442b441a_73e6b3907f447718c2d5&adv_and=https%3A%2F%2Fameliagouge.blogs.sapo.pt"
+  },
+  {
+    "titulo": "Amelinha",
+    "url": "https://amelinha.blix.pt",
+    "urlsapo": "https://amelinha.blogs.sapo.pt",
 	"arquivo": ""
   },
   {
@@ -72,9 +84,15 @@
 	"arquivo": ""
   },
   {
-    "titulo": "Belita A Rainha dos Couratos",
-    "url": "https://belitaarainhadoscouratos.blogspot.com",
-    "urlsapo": "https://belitaarainhadoscouratos.blogs.sapo.pt",
+    "titulo": "Blog do Caixote",
+    "url": "https://oblogdocaixote.blogspot.com",
+    "urlsapo": "https://blogdocaixote.blogs.sapo.pt/",
+	"arquivo": ""
+  },
+  {
+    "titulo": "Bicho do Mato",
+    "url": "https://bichodomato365.wordpress.com",
+    "urlsapo": "https://bicho-do-mato.blogs.sapo.pt/",
 	"arquivo": ""
   },
   {
@@ -93,6 +111,12 @@
     "titulo": "Caixa dos Segredos",
     "url": "https://petitsecrets.blogspot.com",
     "urlsapo": "https://petit-secrets.blogs.sapo.pt",
+	"arquivo": ""
+  },
+  {
+    "titulo": "Cinematograficamente falando",
+    "url": "https://cinematograficamentefalando.com",
+    "urlsapo": "cinematograficamentefalando.blogs.sapo.pt",
 	"arquivo": ""
   },
   {
@@ -171,6 +195,12 @@
     "titulo": "Fire and Earth",
     "url": "https://fire-and-earth.blogspot.com/",
     "urlsapo": "https://fireandearth.blogs.sapo.pt",
+	"arquivo": ""	
+  },
+  {
+    "titulo": "Gare do Oriente, Médio",
+    "url": "https://instagram.com/uziproductions",
+    "urlsapo": "https://gdom.blogs.sapo.pt",
 	"arquivo": ""	
   },
   {
@@ -339,6 +369,12 @@
     "titulo": "Tertúlia Benfiquista",
     "url": "https://tertuliabenfiquista.blogspot.com",
     "urlsapo": "https://tertuliabenfiquista.blogs.sapo.pt",
+	"arquivo": ""	
+  },
+  {
+    "titulo": "The Travellight World",
+    "url": "https://thetravellightworld.com",
+    "urlsapo": "https://thetravellightworld.blogs.sapo.pt",
 	"arquivo": ""	
   },
   {
