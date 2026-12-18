@@ -63,13 +63,16 @@ const row = document.createElement("div");
 
 row.className = "blog";
 
-// Se não existir URL, utilizar o endereço do arquivo
-const urlPrincipal = blog.url?.trim() || blog.arquivo?.trim() || "";
+// Verificar se o blog tem URL
+const urlPrincipal = blog.url?.trim() || "";
 
 let html = `
-    <a href="${urlPrincipal}" target="_blank" rel="noopener noreferrer">
-        ${blog.titulo}
-    </a>
+    ${urlPrincipal
+        ? `<a href="${urlPrincipal}" target="_blank" rel="noopener noreferrer">
+               ${blog.titulo}
+           </a>`
+        : `<span class="blog-title">${blog.titulo}</span>`
+    }
 
     ${blog.url ? `<span class="url">${blog.url}</span>` : ""}
 `;
