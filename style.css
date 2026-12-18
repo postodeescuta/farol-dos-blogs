@@ -280,12 +280,19 @@ a.arquivo-link::after {
 
 .more-suggestions {
     margin-top: 1rem;
-    text-align: center;
+    text-align: right;
 }
 
 .more-suggestions a {
+    display: inline-block;
     font-weight: 600;
     text-decoration: none;
+    color: #153b63;
+}
+
+.more-suggestions a:hover {
+    color: #d63c39;
+    text-decoration: underline;
 }
 
 
