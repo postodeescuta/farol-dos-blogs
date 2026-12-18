@@ -59,17 +59,20 @@ function renderizar(lista) {
 
         }
 
-        const row = document.createElement("div");
+const row = document.createElement("div");
 
-        row.className = "blog";
+row.className = "blog";
 
-        let html = `
-            <a href="${blog.url}" target="_blank">
-                ${blog.titulo}
-            </a>
+// Se não existir URL, utilizar o endereço do arquivo
+const urlPrincipal = blog.url?.trim() || blog.arquivo?.trim() || "";
 
-            <span class="url">${blog.url}</span>
-        `;
+let html = `
+    <a href="${urlPrincipal}" target="_blank" rel="noopener noreferrer">
+        ${blog.titulo}
+    </a>
+
+    ${blog.url ? `<span class="url">${blog.url}</span>` : ""}
+`;
 
         if (blog.urlsapo) {
 
