@@ -282,6 +282,12 @@
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Flivrosecoisasdavida.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Flivrosecoisasdavida.blogs.sapo.pt"	
   },
   {
+    "titulo": "Longing For Colors",
+    "url": "https://longingforcolors.blix.pt",
+    "urlsapo": "https://longingforcolors.blogs.sapo.pt",
+	"arquivo": ""	
+  },
+  {
     "titulo": "Ma-Schamba",
     "url": "",
     "urlsapo": "https://ma-schamba.blogs.sapo.pt",
@@ -342,6 +348,12 @@
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fnaomecansodisto.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fnaomecansodisto.blogs.sapo.pt"	
   },
   {
+    "titulo": "NOZ",
+    "url": "https://noz02.blogspot.com",
+    "urlsapo": "https://noz.blogs.sapo.pt",
+	"arquivo": ""	
+  },
+  {
     "titulo": "O Blog do Fi",
     "url": "https://oblogdofi.blogs.sapo.pt",
     "urlsapo": "https://oblogdofi.blogs.sapo.pt",
@@ -393,6 +405,12 @@
     "titulo": "Sorriso Incógnito",
     "url": "https://sorrisoincognitoblog.blogspot.com",
     "urlsapo": "https://sorrisoincognito.blogs.sapo.pt",
+	"arquivo": ""	
+  },
+  {
+    "titulo": "Sweet Stuff",
+    "url": "https://sweetstuffblog.substack.com",
+    "urlsapo": "https://sweetstuff.blogs.sapo.pt",
 	"arquivo": ""	
   },
   {
