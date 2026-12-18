@@ -12,6 +12,12 @@
 	"arquivo": ""	
   },
   {
+    "titulo": "A Espuma dos Dias",
+    "url": "https://aespumadosdias.blix.pt",
+    "urlsapo": "https://aespumadosdias.blogs.sapo.pt",
+	"arquivo": ""	
+  },
+  {
     "titulo": "A Lua Está Linda Hoje",
     "url": "https://umdespirdealma.blogspot.com",
     "urlsapo": "https://aluaestalindahoje.blogs.sapo.pt",
@@ -61,7 +67,7 @@
   },
   {
     "titulo": "Aquém Tejo",
-    "url": "https://aquem-tejo.blogs.sapo.pt",
+    "url": "",
     "urlsapo": "https://aquem-tejo.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?q=https%3A%2F%2Faquem-tejo.blogs.sapo.pt%2F&l=pt&from=19910806&to=20261217&trackingId=0ff1ac60eb25442b441a_f9497ca4f280f8835579&adv_and=https%3A%2F%2Faquem-tejo.blogs.sapo.pt%2F"
   },
@@ -163,13 +169,13 @@
   },
   {
     "titulo": "Desabafos Agridoce",
-    "url": "https://desabafosagridoces.blogs.sapo.pt",
+    "url": "",
     "urlsapo": "https://desabafosagridoces.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fdesabafosagridoces.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fdesabafosagridoces.blogs.sapo.pt"	
   },
   {
     "titulo": "Diário das Minhas Finanças Pessoais",
-    "url": "https://diariodasminhas.blogs.sapo.pt",
+    "url": "",
     "urlsapo": "https://diariodasminhas.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fdiariodasminhasfinancaspessoais.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fdiariodasminhasfinancaspessoais.blogs.sapo.pt"	
   },
@@ -181,7 +187,7 @@
   },
   {
     "titulo": "Em Letras Pequeninas",
-    "url": "https://emletraspequeninas.blogs.sapo.pt",
+    "url": "",
     "urlsapo": "https://emletraspequeninas.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Femletraspequeninas.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Femletraspequeninas.blogs.sapo.pt"	
   },
@@ -205,7 +211,7 @@
   },
   {
     "titulo": "Existe um Olhar",
-    "url": "https://existeumolhar.blogs.sapo.pt",
+    "url": "",
     "urlsapo": "https://existeumolhar.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fexisteumolhar.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fexisteumolhar.blogs.sapo.pt"	
   },
@@ -241,7 +247,7 @@
   },
   {
     "titulo": "IM Silva",
-    "url": "https://imsilva.blogs.sapo.pt",
+    "url": "",
     "urlsapo": "https://imsilva.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fimsilva.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fimsilva.blogs.sapo.pt"	
   },
@@ -271,13 +277,13 @@
   },
   {
     "titulo": "Liberdade aos 42",
-    "url": "https://liberdadeaos42.blogs.sapo.pt",
+    "url": "",
     "urlsapo": "https://liberdadeaos42.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fliberdadeaos42.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fliberdadeaos42.blogs.sapo.pt"	
   },
   {
     "titulo": "Livros e Coisas da Vida",
-    "url": "https://livrosecoisasdavida.blogs.sapo.pt",
+    "url": "",
     "urlsapo": "https://livrosecoisasdavida.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Flivrosecoisasdavida.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Flivrosecoisasdavida.blogs.sapo.pt"	
   },
@@ -307,13 +313,13 @@
   },
   {
     "titulo": "Mary M",
-    "url": "https://marym.blogs.sapo.pt",
+    "url": "",
     "urlsapo": "https://marym.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fmarym.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fmarym.blogs.sapo.pt"	
   },
   {
     "titulo": "Miguel Bastos",
-    "url": "https://miguelbastos.blogs.sapo.pt",
+    "url": "",
     "urlsapo": "https://miguelbastos.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fmiguelbastos.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fmiguelbastos.blogs.sapo.pt"	
   },
@@ -331,19 +337,19 @@
   },  
   {
     "titulo": "Na Sombra da Luz",
-    "url": "https://nasombradaluz.blogs.sapo.pt",
+    "url": "",
     "urlsapo": "https://nasombradaluz.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fnasombradaluz.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fnasombradaluz.blogs.sapo.pt"	
   },
   {
     "titulo": "Nas Nuvens de um Terceiro Andar",
-    "url": "https://nasnuvensdeumterceiroandar.blogs.sapo.pt",
+    "url": "",
     "urlsapo": "https://nasnuvensdeumterceiroandar.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fnasnuvensdeumterceiroandar.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fnasnuvensdeumterceiroandar.blogs.sapo.pt"	
   },
   {
     "titulo": "Não Me Canso Disto",
-    "url": "https://naomecansodisto.blogs.sapo.pt",
+    "url": "",
     "urlsapo": "https://naomecansodisto.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fnaomecansodisto.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fnaomecansodisto.blogs.sapo.pt"	
   },
@@ -355,13 +361,13 @@
   },
   {
     "titulo": "O Blog do Fi",
-    "url": "https://oblogdofi.blogs.sapo.pt",
+    "url": "",
     "urlsapo": "https://oblogdofi.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Foblogdofi.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Foblogdofi.blogs.sapo.pt"	
   },
   {
     "titulo": "Para Soltar Ideias",
-    "url": "https://parasoltarideias.blogs.sapo.pt",
+    "url": "",
     "urlsapo": "https://parasoltarideias.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fparasoltarideias.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fparasoltarideias.blogs.sapo.pt"	
   },
@@ -397,7 +403,7 @@
   },
   {
     "titulo": "SardinhaSemlata",
-    "url": "https://sardinhasemlata.blogs.sapo.pt",
+    "url": "",
     "urlsapo": "https://sardinhasemlata.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?q=https%3A%2F%2Fsardinhasemlata.blogs.sapo.pt&l=pt&from=19910806&to=20261217&trackingId=0ff1ac60eb25442b441a_93ea47541299035ef550&adv_and=https%3A%2F%2Fsardinhasemlata.blogs.sapo.pt"	
   },
@@ -433,7 +439,7 @@
   },
   {
     "titulo": "Twice a Week",
-    "url": "https://twiceaweek.blogs.sapo.pt",
+    "url": "",
     "urlsapo": "https://twiceaweek.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Ftwiceaweek.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Ftwiceaweek.blogs.sapo.pt"	
   },
