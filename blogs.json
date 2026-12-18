@@ -144,6 +144,12 @@
 	"arquivo": ""
   },
   {
+    "titulo": "Coffeenando",
+    "url": "",
+    "urlsapo": "https://coffeenando.blogs.sapo.pt/",
+	"arquivo": "https://arquivo.pt/url/search?l=pt&q=coffeenando.blogs.sapo.pt&from=19910806&to=20261218&adv_and=coffeenando.blogs.sapo.pt"
+  },
+  {
     "titulo": "Corta-Fitas",
     "url": "https://www.corta-fitas.pt",
     "urlsapo": "https://corta-fitas.blogs.sapo.pt",
@@ -172,6 +178,18 @@
     "url": "",
     "urlsapo": "https://desabafosagridoces.blogs.sapo.pt",
 	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fdesabafosagridoces.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fdesabafosagridoces.blogs.sapo.pt"	
+  },
+  {
+    "titulo": "Descontos",
+    "url": "https://descontosoblog.wordpress.com",
+    "urlsapo": "https://descontos.blogs.sapo.pt",
+	"arquivo": ""	
+  },
+  {
+    "titulo": "Dezanove",
+    "url": "https://dezanove.pt",
+    "urlsapo": "https://dezanove.blogs.sapo.pt",
+	"arquivo": ""	
   },
   {
     "titulo": "Diário das Minhas Finanças Pessoais",
