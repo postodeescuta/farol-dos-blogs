@@ -85,7 +85,10 @@ function renderizar(lista) {
 
             html += `
                 <span class="arquivo">
-                    <a href="${blog.arquivo}" class="arquivo-link" target="_blank" rel="noopener noreferrer" >
+                    <a href="${blog.arquivo}"
+                       class="arquivo-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
                         Ver no Arquivo.pt
                     </a>
                 </span>
@@ -100,6 +103,9 @@ function renderizar(lista) {
     });
 
 }
+
+
+// Pesquisa de blogs
 
 search.addEventListener("input", () => {
 
@@ -117,66 +123,73 @@ search.addEventListener("input", () => {
 
 });
 
+
+// ========================================
 // Sugestões de leitura automáticas
+// ========================================
 
 const feedUrl =
-  "https://postodeescuta.blogspot.com/feeds/posts/default/-/blogs?alt=rss&max-results=3";
+    "https://postodeescuta.blogspot.com/feeds/posts/default/-/blogs?alt=rss&max-results=3";
 
 fetch(
-  "https://api.rss2json.com/v1/api.json?rss_url=" +
-  encodeURIComponent(feedUrl)
+    "https://api.rss2json.com/v1/api.json?rss_url=" +
+    encodeURIComponent(feedUrl)
 )
 .then(response => response.json())
 .then(data => {
 
-  const container = document.getElementById("highlights-feed");
+    const container = document.getElementById("highlights-feed");
 
-  if (!data.items || data.items.length === 0) {
-    container.innerHTML = "<p>Sem sugestões disponíveis.</p>";
-    return;
-  }
+    if (!data.items || data.items.length === 0) {
 
-const cards = data.items.slice(0, 3).map(post => {
+        container.innerHTML =
+            "<p>Sem sugestões disponíveis.</p>";
 
-    const parser = new DOMParser();
-    const doc = parser.parseFromString(post.description, "text/html");
-
-    const primeiroLink = doc.querySelector("a");
-
-    if (!primeiroLink) {
-      return "";
+        return;
     }
 
-    return `
-      <article class="highlight-card">
-        <h3>
-          <a href="${primeiroLink.href}" target="_blank" rel="noopener">
-            ${primeiroLink.textContent}
-          </a>
-        </h3>
-      </article>
-    `;
+    const cards = data.items.slice(0, 3).map(post => {
 
-  }).join("");
+        const parser = new DOMParser();
 
-  container.innerHTML = `
-    ${cards}
+        const doc = parser.parseFromString(
+            post.description,
+            "text/html"
+        );
 
-    <div class="more-suggestions">
-      <a
-        href="https://postodeescuta.blogspot.com/search/label/blogs"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Mais sugestões →
-      </a>
-    </div>
-  `;
+        const primeiroLink = doc.querySelector("a");
+
+        if (!primeiroLink) {
+            return "";
+        }
+
+        return `
+            <article class="highlight-card">
+
+                <h3>
+                    <a href="${primeiroLink.href}"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        ${primeiroLink.textContent}
+                    </a>
+                </h3>
+
+            </article>
+        `;
+
+    }).join("");
+
+    // Inserir apenas os cartões na grelha.
+    // O link "Mais sugestões" está no index.html.
+
+    container.innerHTML = cards;
 
 })
 .catch(error => {
-  console.error(error);
 
-  document.getElementById("highlights-feed").innerHTML =
-    "<p>Não foi possível carregar as sugestões.</p>";
+    console.error(error);
+
+    document.getElementById("highlights-feed").innerHTML =
+        "<p>Não foi possível carregar as sugestões.</p>";
+
 });
