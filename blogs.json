@@ -1,470 +1,548 @@
 [
   {
     "titulo": "7 Dias Nutridos de Sabores",
-    "url": "https://7diasnutridosdesaboresblog.blix.pt/",
+    "url": "[https://7diasnutridosdesaboresblog.blix.pt/",
     "urlsapo": "https://7diasnutridosdesabores.blogs.sapo.pt",
-	"arquivo": ""
+    "arquivo": ""
   },
   {
     "titulo": "A Dizer Coisas",
     "url": "https://dizercoisas.blix.pt/",
     "urlsapo": "https://adizercoisas.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "A Espuma dos Dias",
     "url": "https://aespumadosdias.blix.pt",
     "urlsapo": "https://aespumadosdias.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "A Lua Está Linda Hoje",
     "url": "https://umdespirdealma.blogspot.com",
     "urlsapo": "https://aluaestalindahoje.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "A Poesia do Drible",
     "url": "",
     "urlsapo": "https://apoesiadodrible.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fapoesiadodrible.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fapoesiadodrible.blogs.sapo.pt"
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fapoesiadodrible.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fapoesiadodrible.blogs.sapo.pt"
   },
   {
     "titulo": "A Cor da Escrita",
     "url": "https://acordaescrita2.blogspot.com",
     "urlsapo": "https://acordaescrita.blogs.sapo.pt",
-	"arquivo": ""
+    "arquivo": ""
   },
   {
     "titulo": "A Gata Christie",
     "url": "https://agatachristieblog.wordpress.com/",
     "urlsapo": "https://agatachristie.blogs.sapo.pt",
-	"arquivo": ""
+    "arquivo": ""
   },
   {
     "titulo": "A Lupa de Alguém",
     "url": "https://alupadealguemblog.blogspot.com/",
     "urlsapo": "https://a-lupa-de-alguem.blogs.sapo.pt/",
-	"arquivo": ""
+    "arquivo": ""
   },
   {
     "titulo": "Alice Alfazema",
     "url": "https://alicealfazema.substack.com",
     "urlsapo": "https://alicealfazema.blogs.sapo.pt",
-	"arquivo": ""
+    "arquivo": ""
   },
   {
     "titulo": "Amélia Gouge",
     "url": "",
     "urlsapo": "https://ameliagouge.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?q=https%3A%2F%2Fameliagouge.blogs.sapo.pt&l=pt&from=19910806&to=20261217&trackingId=0ff1ac60eb25442b441a_73e6b3907f447718c2d5&adv_and=https%3A%2F%2Fameliagouge.blogs.sapo.pt"
+    "arquivo": "https://arquivo.pt/url/search?q=https%3A%2F%2Fameliagouge.blogs.sapo.pt&l=pt&from=19910806&to=20261217&trackingId=0ff1ac60eb25442b441a_73e6b3907f447718c2d5&adv_and=https%3A%2F%2Fameliagouge.blogs.sapo.pt"
   },
   {
     "titulo": "Amelinha",
     "url": "https://amelinha.blix.pt",
     "urlsapo": "https://amelinha.blogs.sapo.pt",
-	"arquivo": ""
+    "arquivo": ""
   },
   {
     "titulo": "Aquém Tejo",
     "url": "",
     "urlsapo": "https://aquem-tejo.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?q=https%3A%2F%2Faquem-tejo.blogs.sapo.pt%2F&l=pt&from=19910806&to=20261217&trackingId=0ff1ac60eb25442b441a_f9497ca4f280f8835579&adv_and=https%3A%2F%2Faquem-tejo.blogs.sapo.pt%2F"
+    "arquivo": "https://arquivo.pt/url/search?q=https%3A%2F%2Faquem-tejo.blogs.sapo.pt%2F&l=pt&from=19910806&to=20261217&trackingId=0ff1ac60eb25442b441a_f9497ca4f280f8835579&adv_and=https%3A%2F%2Faquem-tejo.blogs.sapo.pt%2F"
   },
   {
     "titulo": "Arca de Darwin",
     "url": "https://arcadedarwin2.blogspot.com",
     "urlsapo": "https://arcadedarwin.blogs.sapo.pt",
-	"arquivo": ""
+    "arquivo": ""
   },
   {
     "titulo": "Atencional",
     "url": "https://atencional.wordpress.com/",
     "urlsapo": "https://atencional.blogs.sapo.pt",
-	"arquivo": ""
+    "arquivo": ""
   },
   {
     "titulo": "A Herança do Vazio",
     "url": "https://aherancadovazio50.blogspot.com/",
     "urlsapo": "https://aherancadovazio.blogs.sapo.pt/",
-	"arquivo": ""
-  },  
+    "arquivo": ""
+  },
   {
     "titulo": "A Thousand Books",
     "url": "https://athousandbooks.blix.pt",
     "urlsapo": "https://athousandbooks.blogs.sapo.pt",
-	"arquivo": ""
+    "arquivo": ""
   },
   {
     "titulo": "Barulho de Fundo",
     "url": "https://instagram.com/maria__clementina__",
     "urlsapo": "https://barulho-de-fundo.blogs.sapo.pt/",
-	"arquivo": ""
+    "arquivo": ""
   },
   {
     "titulo": "Blog do Caixote",
     "url": "https://oblogdocaixote.blogspot.com",
     "urlsapo": "https://blogdocaixote.blogs.sapo.pt/",
-	"arquivo": ""
+    "arquivo": ""
   },
   {
     "titulo": "Bicho do Mato",
     "url": "https://bichodomato365.wordpress.com",
     "urlsapo": "https://bicho-do-mato.blogs.sapo.pt/",
-	"arquivo": ""
+    "arquivo": ""
   },
   {
     "titulo": "Burro Velho 2",
     "url": "https://blogburrovelho.blogspot.com",
     "urlsapo": "https://burrovelho2.blogs.sapo.pt",
-	"arquivo": ""
+    "arquivo": ""
   },
   {
     "titulo": "Caixa dos Segredos",
     "url": "https://petitsecrets.blogspot.com",
     "urlsapo": "https://petit-secrets.blogs.sapo.pt",
-	"arquivo": ""
+    "arquivo": ""
   },
   {
     "titulo": "Cantinho da Casa",
     "url": "https://cantinhodacasa22.blogspot.com",
     "urlsapo": "https://cantinhodacasa.blogs.sapo.pt",
-	"arquivo": ""
+    "arquivo": ""
   },
   {
     "titulo": "Célia Correia Loureiro",
     "url": "https://www.instagram.com/celiacorreialoureiro",
     "urlsapo": "https://celiacorreialoureiro.blogs.sapo.pt",
-	"arquivo": ""
+    "arquivo": ""
   },
   {
     "titulo": "Cinematograficamente falando",
     "url": "https://cinematograficamentefalando.com",
     "urlsapo": "cinematograficamentefalando.blogs.sapo.pt",
-	"arquivo": ""
+    "arquivo": ""
   },
   {
     "titulo": "Coffeenando",
     "url": "",
     "urlsapo": "https://coffeenando.blogs.sapo.pt/",
-	"arquivo": "https://arquivo.pt/url/search?l=pt&q=coffeenando.blogs.sapo.pt&from=19910806&to=20261218&adv_and=coffeenando.blogs.sapo.pt"
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=coffeenando.blogs.sapo.pt&from=19910806&to=20261218&adv_and=coffeenando.blogs.sapo.pt"
   },
   {
     "titulo": "Corta-Fitas",
     "url": "https://www.corta-fitas.pt",
     "urlsapo": "https://corta-fitas.blogs.sapo.pt",
-	"arquivo": ""
+    "arquivo": ""
   },
   {
     "titulo": "Crónicas no Bar da Praia",
     "url": "https://substack.com/@jonaasribeiro",
     "urlsapo": "https://cronicasnobardapraia.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Da Vida de Pi",
     "url": "https://pinilla77.substack.com/",
     "urlsapo": "https://davidadepi.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Delito de Opinião",
     "url": "https://delitodeopiniao.pt",
     "urlsapo": "https://delitodeopiniao.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
-    "titulo": "Desabafos Agridoce",
+    "titulo": "Desabafos Agridoces",
     "url": "",
     "urlsapo": "https://desabafosagridoces.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fdesabafosagridoces.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fdesabafosagridoces.blogs.sapo.pt"	
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fdesabafosagridoces.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fdesabafosagridoces.blogs.sapo.pt"
   },
   {
     "titulo": "Descontos",
     "url": "https://descontosoblog.wordpress.com",
     "urlsapo": "https://descontos.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Dezanove",
     "url": "https://dezanove.pt",
     "urlsapo": "https://dezanove.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Diário das Minhas Finanças Pessoais",
     "url": "",
     "urlsapo": "https://diariodasminhas.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fdiariodasminhasfinancaspessoais.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fdiariodasminhasfinancaspessoais.blogs.sapo.pt"	
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fdiariodasminhasfinancaspessoais.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fdiariodasminhasfinancaspessoais.blogs.sapo.pt"
   },
   {
     "titulo": "Diário de Caminhada",
     "url": "https://diariodecaminhante.blogspot.com",
     "urlsapo": "https://diariodecaminhada.blogs.sapo.pt/",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Em Letras Pequeninas",
     "url": "",
     "urlsapo": "https://emletraspequeninas.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Femletraspequeninas.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Femletraspequeninas.blogs.sapo.pt"	
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Femletraspequeninas.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Femletraspequeninas.blogs.sapo.pt"
   },
   {
     "titulo": "Entre Curvas",
     "url": "https://entrecurvas.pt",
     "urlsapo": "",
-	"arquivo": ""	
-  },  
+    "arquivo": ""
+  },
   {
     "titulo": "Entre Parêntesis",
     "url": "https://entre-parentesis.pt",
     "urlsapo": "https://entre-parentesis.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Eu Como Leitora",
     "url": "https://substack.com/@filipamc/posts",
     "urlsapo": "https://eucomoleitora.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Existe um Olhar",
     "url": "",
     "urlsapo": "https://existeumolhar.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fexisteumolhar.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fexisteumolhar.blogs.sapo.pt"	
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fexisteumolhar.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fexisteumolhar.blogs.sapo.pt"
   },
   {
     "titulo": "Filocriatividade",
     "url": "https://filocriatividade.com/",
     "urlsapo": "https://joanarssousa.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Fire and Earth",
     "url": "https://fire-and-earth.blogspot.com/",
     "urlsapo": "https://fireandearth.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Gare do Oriente, Médio",
     "url": "https://instagram.com/uziproductions",
     "urlsapo": "https://gdom.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Gonn1000",
     "url": "https://gonn1000.wordpress.com",
     "urlsapo": "https://gonn1000.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Horas Extraordinárias",
     "url": "https://horasextraordinariasblog.blogspot.com/",
     "urlsapo": "https://horasextraordinarias.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "IM Silva",
     "url": "",
     "urlsapo": "https://imsilva.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fimsilva.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fimsilva.blogs.sapo.pt"	
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fimsilva.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fimsilva.blogs.sapo.pt"
   },
   {
     "titulo": "Jonasnuts",
     "url": "https://jonasnuts.com",
     "urlsapo": "https://jonasnuts.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "JA Machado Sem Terra",
     "url": "https://literalmentejamachado.blogspot.com",
     "urlsapo": "https://jamachadosemterra.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "LadoSab",
     "url": "https://josedaxa.blogspot.com",
     "urlsapo": "https://ladosab.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Ler por Aí",
     "url": "https://rabiscoslivrosgatos.wordpress.com",
     "urlsapo": "https://ler-por-ai.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Liberdade aos 42",
     "url": "",
     "urlsapo": "https://liberdadeaos42.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fliberdadeaos42.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fliberdadeaos42.blogs.sapo.pt"	
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fliberdadeaos42.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fliberdadeaos42.blogs.sapo.pt"
   },
   {
     "titulo": "Livros e Coisas da Vida",
     "url": "",
     "urlsapo": "https://livrosecoisasdavida.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Flivrosecoisasdavida.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Flivrosecoisasdavida.blogs.sapo.pt"	
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Flivrosecoisasdavida.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Flivrosecoisasdavida.blogs.sapo.pt"
   },
   {
     "titulo": "Longing For Colors",
     "url": "https://longingforcolors.blix.pt",
     "urlsapo": "https://longingforcolors.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Ma-Schamba",
     "url": "",
     "urlsapo": "https://ma-schamba.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fma-schamba.blogs.sapo.pt&from=19910806&to=20261216&adv_and=https%3A%2F%2Fma-schamba.blogs.sapo.pt"	
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fma-schamba.blogs.sapo.pt&from=19910806&to=20261216&adv_and=https%3A%2F%2Fma-schamba.blogs.sapo.pt"
   },
   {
     "titulo": "Mar de Maio",
     "url": "https://inesmm.substack.com/",
     "urlsapo": "https://mardemaio.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Marta - O Meu Canto",
     "url": "https://marta-omeucanto.blogspot.com",
     "urlsapo": "https://marta-omeucanto.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Mary M",
     "url": "",
     "urlsapo": "https://marym.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fmarym.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fmarym.blogs.sapo.pt"	
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fmarym.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fmarym.blogs.sapo.pt"
   },
   {
     "titulo": "Miguel Bastos",
     "url": "",
     "urlsapo": "https://miguelbastos.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fmiguelbastos.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fmiguelbastos.blogs.sapo.pt"	
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fmiguelbastos.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fmiguelbastos.blogs.sapo.pt"
   },
   {
     "titulo": "Ministério dos Livros",
     "url": "https://ministerio-dos-livros.blogspot.com",
     "urlsapo": "https://ministeriodoslivros.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "My Books News",
     "url": "https://linhasjuntoaomar.wordpress.com/",
     "urlsapo": "https://mybooksnews.blogs.sapo.pt",
-	"arquivo": ""	
-  },  
+    "arquivo": ""
+  },
   {
     "titulo": "Na Sombra da Luz",
     "url": "",
     "urlsapo": "https://nasombradaluz.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fnasombradaluz.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fnasombradaluz.blogs.sapo.pt"	
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fnasombradaluz.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fnasombradaluz.blogs.sapo.pt"
   },
   {
     "titulo": "Nas Nuvens de um Terceiro Andar",
     "url": "",
     "urlsapo": "https://nasnuvensdeumterceiroandar.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fnasnuvensdeumterceiroandar.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fnasnuvensdeumterceiroandar.blogs.sapo.pt"	
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fnasnuvensdeumterceiroandar.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fnasnuvensdeumterceiroandar.blogs.sapo.pt"
   },
   {
     "titulo": "Não Me Canso Disto",
     "url": "",
     "urlsapo": "https://naomecansodisto.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fnaomecansodisto.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fnaomecansodisto.blogs.sapo.pt"	
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fnaomecansodisto.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fnaomecansodisto.blogs.sapo.pt"
   },
   {
     "titulo": "NOZ",
     "url": "https://noz02.blogspot.com",
     "urlsapo": "https://noz.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "O Blog do Fi",
     "url": "",
     "urlsapo": "https://oblogdofi.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Foblogdofi.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Foblogdofi.blogs.sapo.pt"	
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Foblogdofi.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Foblogdofi.blogs.sapo.pt"
   },
   {
     "titulo": "Para Soltar Ideias",
     "url": "",
     "urlsapo": "https://parasoltarideias.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fparasoltarideias.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fparasoltarideias.blogs.sapo.pt"	
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Fparasoltarideias.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Fparasoltarideias.blogs.sapo.pt"
   },
   {
     "titulo": "Posto de Escuta",
     "url": "https://postodeescuta.blogspot.com",
     "urlsapo": "https://postodeescuta.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Presidiário",
     "url": "https://assincronicamente.blogspot.com",
     "urlsapo": "https://presidiario.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Práxis",
     "url": "https://praxxiss.blogspot.com/",
     "urlsapo": "https://praxis.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Quinta Emenda",
     "url": "https://blogquintaemenda.blogspot.com",
     "urlsapo": "https://quintaemenda.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Rita da Nova",
     "url": "https://ritadanova.substack.com",
     "urlsapo": "https://ritadanova.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "SardinhaSemlata",
     "url": "",
     "urlsapo": "https://sardinhasemlata.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?q=https%3A%2F%2Fsardinhasemlata.blogs.sapo.pt&l=pt&from=19910806&to=20261217&trackingId=0ff1ac60eb25442b441a_93ea47541299035ef550&adv_and=https%3A%2F%2Fsardinhasemlata.blogs.sapo.pt"	
+    "arquivo": "https://arquivo.pt/url/search?q=https%3A%2F%2Fsardinhasemlata.blogs.sapo.pt&l=pt&from=19910806&to=20261217&trackingId=0ff1ac60eb25442b441a_93ea47541299035ef550&adv_and=https%3A%2F%2Fsardinhasemlata.blogs.sapo.pt"
   },
   {
     "titulo": "Sorriso Incógnito",
     "url": "https://sorrisoincognitoblog.blogspot.com",
     "urlsapo": "https://sorrisoincognito.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Sweet Stuff",
     "url": "https://sweetstuffblog.substack.com",
     "urlsapo": "https://sweetstuff.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Tertúlia Benfiquista",
     "url": "https://tertuliabenfiquista.blogspot.com",
     "urlsapo": "https://tertuliabenfiquista.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "The Travellight World",
     "url": "https://thetravellightworld.com",
     "urlsapo": "https://thetravellightworld.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Todos os Dias",
     "url": "https://todosdiasblog.blogspot.com",
     "urlsapo": "https://todosdias.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
   },
   {
     "titulo": "Twice a Week",
     "url": "",
     "urlsapo": "https://twiceaweek.blogs.sapo.pt",
-	"arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Ftwiceaweek.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Ftwiceaweek.blogs.sapo.pt"	
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=https%3A%2F%2Ftwiceaweek.blogs.sapo.pt&from=19910806&to=20261210&adv_and=https%3A%2F%2Ftwiceaweek.blogs.sapo.pt"
   },
   {
     "titulo": "Vinil e Purpurina",
     "url": "https://carladiasmarques.substack.com",
     "urlsapo": "https://vinilepurpurina.blogs.sapo.pt",
-	"arquivo": ""	
+    "arquivo": ""
+  },
+  {
+    "titulo": "A Estanteentente",
+    "url": "",
+    "urlsapo": "https://aestanteentente.blogs.sapo.pt",
+    "arquivo": ""
+  },
+  {
+    "titulo": "Assins e Assados",
+    "url": "",
+    "urlsapo": "https://assinseassados.blogs.sapo.pt",
+    "arquivo": ""
+  },
+  {
+    "titulo": "E Depois dos 30",
+    "url": "",
+    "urlsapo": "https://edepoisdos30.blogs.sapo.pt",
+    "arquivo": ""
+  },
+  {
+    "titulo": "Histórias à Beira-Rio",
+    "url": "",
+    "urlsapo": "https://historiasabeirario.blogs.sapo.pt",
+    "arquivo": ""
+  },
+  {
+    "titulo": "C'est La Vie Amelie",
+    "url": "",
+    "urlsapo": "https://cestlavieamelie.blogs.sapo.pt",
+    "arquivo": ""
+  },
+  {
+    "titulo": "Educar Comvida",
+    "url": "",
+    "urlsapo": "https://educarcomvida.blogs.sapo.pt",
+    "arquivo": ""
+  },
+  {
+    "titulo": "O Último Fecha a Porta",
+    "url": "",
+    "urlsapo": "https://oultimofechaaporta.blogs.sapo.pt",
+    "arquivo": ""
+  },
+  {
+    "titulo": "Na Pegada do Silêncio",
+    "url": "",
+    "urlsapo": "https://napegadadosilencio.blogs.sapo.pt",
+    "arquivo": ""
+  },
+  {
+    "titulo": "Conversas À Mesa",
+    "url": "",
+    "urlsapo": "https://conversasamesa.blogs.sapo.pt",
+    "arquivo": ""
+  },
+  {
+    "titulo": "Cardilium",
+    "url": "",
+    "urlsapo": "https://cardilium.blogs.sapo.pt",
+    "arquivo": ""
+  },
+  {
+    "titulo": "Debaixo Dos Arcos",
+    "url": "",
+    "urlsapo": "https://debaixodosarcos.blogs.sapo.pt",
+    "arquivo": ""
+  },
+  {
+    "titulo": "O Livro Pensamento",
+    "url": "",
+    "urlsapo": "https://olivropensamento.blogs.sapo.pt",
+    "arquivo": ""
+  },
+  {
+    "titulo": "Bike Azores",
+    "url": "",
+    "urlsapo": "https://bikeazores.blogs.sapo.pt",
+    "arquivo": ""
   }
 ]
