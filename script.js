@@ -42,8 +42,12 @@ function renderizar(lista) {
 
     lista.forEach(blog => {
 
-        const primeiraLetra =
-            blog.titulo.charAt(0).toUpperCase();
+const primeiraLetra = blog.titulo
+    .charAt(0)
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toUpperCase();
+
 
         if (primeiraLetra !== letraAtual) {
 
