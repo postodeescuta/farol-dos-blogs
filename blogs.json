@@ -4,6 +4,7 @@
     "url": "[https://7diasnutridosdesaboresblog.blix.pt/",
     "urlsapo": "https://7diasnutridosdesabores.blogs.sapo.pt",
     "arquivo": ""
+	"categorias": ["culinária"]
   },
   {
     "titulo": "A Dizer Coisas",
@@ -638,5 +639,12 @@
     "urlsapo": "https://viajarporquesim.blogs.sapo.pt",
     "arquivo": "",
 	"categorias": ["viagens"]
+  },
+  {
+    "titulo": "Belita, a Rainha dos Couratos",
+    "url": "https://belitaarainhadoscouratos.blogspot.com",
+    "urlsapo": "https://belitaarainhadoscouratos.blogs.sapo.pt",
+    "arquivo": "",
+	"categorias": ["culinária"]
   }
 ]
