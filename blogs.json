@@ -468,12 +468,6 @@
     "arquivo": ""
   },
   {
-    "titulo": "A Estanteentente",
-    "url": "",
-    "urlsapo": "https://aestanteentente.blogs.sapo.pt",
-    "arquivo": ""
-  },
-  {
     "titulo": "Assins e Assados",
     "url": "https://assinseassados.com",
     "urlsapo": "https://assinseassados.blogs.sapo.pt",
@@ -483,7 +477,7 @@
     "titulo": "E Depois dos 30",
     "url": "",
     "urlsapo": "https://edepoisdos30.blogs.sapo.pt",
-    "arquivo": ""
+    "arquivo": "https://arquivo.pt/url/search?q=https%3A%2F%2Fedepoisdos30.blogs.sapo.pt&l=pt&from=19910806&to=20261221&trackingId=bde4a41cbc8b2ced6ac7_cc6b234c88e1c621b832&adv_and=https%3A%2F%2Fedepoisdos30.blogs.sapo.pt"
   },
   {
     "titulo": "Histórias à Beira-Rio",
@@ -493,7 +487,7 @@
   },
   {
     "titulo": "C'est La Vie Amelie",
-    "url": "",
+    "url": "https://cestlavieamelie.blix.pt",
     "urlsapo": "https://cestlavieamelie.blogs.sapo.pt",
     "arquivo": ""
   },
@@ -513,29 +507,29 @@
     "titulo": "Na Pegada do Silêncio",
     "url": "",
     "urlsapo": "https://napegadadosilencio.blogs.sapo.pt",
-    "arquivo": ""
+    "arquivo": "https://arquivo.pt/url/search?q=https%3A%2F%2Fnapegadadosilencio.blogs.sapo.pt&l=pt&from=19910806&to=20261221&trackingId=bde4a41cbc8b2ced6ac7_04e3249378c0667667ff&adv_and=https%3A%2F%2Fnapegadadosilencio.blogs.sapo.pt"
   },
   {
     "titulo": "Conversas à Mesa",
     "url": "",
     "urlsapo": "https://conversasamesa.blogs.sapo.pt",
-    "arquivo": ""
+    "arquivo": "https://arquivo.pt/url/search?q=https%3A%2F%2Fconversasamesa.blogs.sapo.pt&l=pt&from=19910806&to=20261221&trackingId=bde4a41cbc8b2ced6ac7_708207932a827447e9c3&adv_and=https%3A%2F%2Fconversasamesa.blogs.sapo.pt"
   },
   {
     "titulo": "Cardilium",
     "url": "",
     "urlsapo": "https://cardilium.blogs.sapo.pt",
-    "arquivo": ""
+    "arquivo": "https://arquivo.pt/url/search?q=https%3A%2F%2Fcardilium.blogs.sapo.pt&l=pt&from=19910806&to=20261221&trackingId=bde4a41cbc8b2ced6ac7_58d9a713d2558bfdde04&adv_and=https%3A%2F%2Fcardilium.blogs.sapo.pt"
   },
   {
     "titulo": "Debaixo dos Arcos",
     "url": "",
     "urlsapo": "https://debaixodosarcos.blogs.sapo.pt",
-    "arquivo": ""
+    "arquivo": "https://arquivo.pt/url/search?q=https%3A%2F%2Fdebaixodosarcos.blogs.sapo.pt&l=pt&from=19910806&to=20261221&trackingId=bde4a41cbc8b2ced6ac7_c5003df5ec1148db7a28&adv_and=https%3A%2F%2Fdebaixodosarcos.blogs.sapo.pt"
   },
   {
     "titulo": "O Livro Pensamento",
-    "url": "",
+    "url": "https://olivropensamentoblog.blogspot.com",
     "urlsapo": "https://olivropensamento.blogs.sapo.pt",
     "arquivo": ""
   },
@@ -550,5 +544,41 @@
     "url": "",
     "urlsapo": "https://sporting.blogs.sapo.pt",
     "arquivo": "https://arquivo.pt/url/search?l=pt&q=sporting.blogs.sapo.pt&from=19910806&to=20261219&adv_and=sporting.blogs.sapo.pt"
+  },
+  {
+    "titulo": "Quinta à noite",
+    "url": "https://quintaanoite.blix.pt",
+    "urlsapo": "https://quinta-a-noite.blogs.sapo.pt",
+    "arquivo": ""
+  },
+  {
+    "titulo": "O Caderno de Linhas",
+    "url": "https://ocadernodelinhas.blogspot.com",
+    "urlsapo": "https://ocadernodelinhas.blogs.sapo.pt",
+    "arquivo": ""
+  },
+  {
+    "titulo": "Inês N. Almeida",
+    "url": "",
+    "urlsapo": "https://inesnobredealmeida.blogs.sapo.pt",
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=inesnobredealmeida.blogs.sapo.pt&from=19910806&to=20261221&adv_and=inesnobredealmeida.blogs.sapo.pt"
+  },
+  {
+    "titulo": "Designing My Dream Life",
+    "url": "https://substack.com/@designingmydlife",
+    "urlsapo": "https://designingmydreamlife.blogs.sapo.pt",
+    "arquivo": ""
+  },
+  {
+    "titulo": "A wonderful day",
+    "url": "https://awonderfulday2.blogspot.com",
+    "urlsapo": "https://awonderfulday.blogs.sapo.pt",
+    "arquivo": ""
+  },
+  {
+    "titulo": "Diário de um Espetador",
+    "url": "",
+    "urlsapo": "https://diariodeumespetador.blogs.sapo.pt/",
+    "arquivo": "https://arquivo.pt/url/search?q=diariodeumespetador.blogs.sapo.pt&l=pt&from=19910806&to=20261221&trackingId=bde4a41cbc8b2ced6ac7_4ffaa65461c487e245d1&adv_and=diariodeumespetador.blogs.sapo.pt"
   }
 ]
