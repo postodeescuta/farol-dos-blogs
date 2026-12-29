@@ -149,7 +149,7 @@
 	"categorias": ["diários"]
   },
   {
-    "titulo": "Cinematograficamente falando",
+    "titulo": "Cinematograficamente Falando",
     "url": "https://cinematograficamentefalando.com",
     "urlsapo": "cinematograficamentefalando.blogs.sapo.pt",
     "arquivo": "",
@@ -619,7 +619,7 @@
 	"categorias": ["desporto"]
   },
   {
-    "titulo": "Quinta à noite",
+    "titulo": "Quinta à Noite",
     "url": "https://quintaanoite.blix.pt",
     "urlsapo": "https://quinta-a-noite.blogs.sapo.pt",
     "arquivo": ""
@@ -644,13 +644,13 @@
 	"categorias": ["criatividade"]
   },
   {
-    "titulo": "A wonderful day",
+    "titulo": "A Wonderful Day",
     "url": "https://awonderfulday2.blogspot.com",
     "urlsapo": "https://awonderfulday.blogs.sapo.pt",
     "arquivo": ""
   },
   {
-    "titulo": "Diário de um Espetador",
+    "titulo": "Diário De Um Espetador",
     "url": "",
     "urlsapo": "https://diariodeumespetador.blogs.sapo.pt/",
     "arquivo": "https://arquivo.pt/url/search?q=diariodeumespetador.blogs.sapo.pt&l=pt&from=19910806&to=20261221&trackingId=bde4a41cbc8b2ced6ac7_4ffaa65461c487e245d1&adv_and=diariodeumespetador.blogs.sapo.pt"
@@ -695,7 +695,7 @@
 	"categorias": ["diários"]
   },
   {
-    "titulo": "Lost in Wonderland",
+    "titulo": "Lost In Wonderland",
     "url": "",
     "urlsapo": "https://liwl.blogs.sapo.pt",
     "arquivo": "https://arquivo.pt/url/search?q=liwl.blogs.sapo.pt&l=pt&from=19910806&to=20261221&trackingId=bde4a41cbc8b2ced6ac7_2d2099c069f65365e013&adv_and=liwl.blogs.sapo.pt",
@@ -756,5 +756,40 @@
     "urlsapo": "cidadedosleoes.blogs.sapo.pt",
     "arquivo": "",
 	"categorias": ["diários"]
+  },
+  {
+    "titulo": "Caminhos Marinhos",
+    "url": "",
+    "urlsapo": "https://caminhosmarinhos.blogs.sapo.pt",
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=caminhosmarinhos.blogs.sapo.pt&from=19910806&to=20261229&adv_and=caminhosmarinhos.blogs.sapo.pt",
+	"categorias": ["leituras"]
+  },
+  {
+    "titulo": "Gramofone",
+    "url": "",
+    "urlsapo": "https://gramofone.blogs.sapo.pt",
+    "arquivo": "https://arquivo.pt/url/search?q=gramofone.blogs.sapo.pt&l=pt&from=19910806&to=20261229&trackingId=5468a25b86ba2afba207_c8f8dc83446d9b8d87c0&adv_and=gramofone.blogs.sapo.pt",
+	"categorias": ["cultura"]
+  },
+  {
+    "titulo": "Mariana",
+    "url": "https://substack.com/@marianamj",
+    "urlsapo": "https://meiatigela.blogs.sapo.pt",
+    "arquivo": "",
+	"categorias": ["leituras"]
+  },
+  {
+    "titulo": "Girl On Film",
+    "url": "https://agirlonfilm.com",
+    "urlsapo": "https://agirlonfilm.blogs.sapo.pt",
+    "arquivo": "",
+	"categorias": ["cultura"]
+  },
+  {
+    "titulo": "After Peter",
+    "url": "",
+    "urlsapo": "https://afterpeter.blogs.sapo.pt",
+    "arquivo": "https://arquivo.pt/url/search?q=afterpeter.blogs.sapo.pt&l=pt&from=19910806&to=20261229&trackingId=5468a25b86ba2afba207_7c00e0217a737a2ab0e3&adv_and=afterpeter.blogs.sapo.pt",
+	"categorias": ["cultura"]
   }
 ]
