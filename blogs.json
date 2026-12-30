@@ -791,5 +791,40 @@
     "urlsapo": "https://afterpeter.blogs.sapo.pt",
     "arquivo": "https://arquivo.pt/url/search?q=afterpeter.blogs.sapo.pt&l=pt&from=19910806&to=20261229&trackingId=5468a25b86ba2afba207_7c00e0217a737a2ab0e3&adv_and=afterpeter.blogs.sapo.pt",
 	"categorias": ["cultura"]
+  },
+  {
+    "titulo": "Horizonte Artificial",
+    "url": "https://horizonteartificialblog.blogspot.com",
+    "urlsapo": "https://horizonteartificial.blogs.sapo.pt",
+    "arquivo": "",
+	"categorias": ["diários"]
+  },
+  {
+    "titulo": "Viagens Por Dentro Dos Dias",
+    "url": "",
+    "urlsapo": "https://agb.blogs.sapo.pt",
+    "arquivo": "https://arquivo.pt/url/search?l=pt&q=agb.blogs.sapo.pt&from=19910806&to=20261230&adv_and=agb.blogs.sapo.pt",
+	"categorias": ["opinião"]
+  },
+  {
+    "titulo": "Helena Sacadura Cabral",
+    "url": "",
+    "urlsapo": "https://helenasacaduracabral.blogs.sapo.pt",
+    "arquivo": "https://arquivo.pt/url/search?q=helenasacaduracabral.blogs.sapo.pt&l=pt&from=19910806&to=20261230&trackingId=5468a25b86ba2afba207_135c89ebb10a23ac4001&adv_and=helenasacaduracabral.blogs.sapo.pt",
+	"categorias": ["opinião"]
+  },
+  {
+    "titulo": "Coisas Que...",
+    "url": "",
+    "urlsapo": "https://coisasque.blogs.sapo.pt",
+    "arquivo": "https://arquivo.pt/url/search?q=coisasque.blogs.sapo.pt&l=pt&from=19910806&to=20261230&trackingId=5468a25b86ba2afba207_c0e625123fe489d53ec7&adv_and=coisasque.blogs.sapo.pt",
+	"categorias": ["diários"]
+  },
+  {
+    "titulo": "Médica em Construção",
+    "url": "",
+    "urlsapo": "https://medicaemconstrucao.blogs.sapo.pt",
+    "arquivo": "https://arquivo.pt/url/search?q=medicaemconstrucao.blogs.sapo.pt&l=pt&from=19910806&to=20261230&trackingId=5468a25b86ba2afba207_f97aff69265956f5c917&adv_and=medicaemconstrucao.blogs.sapo.pt",
+	"categorias": ["diários"]
   }
 ]
